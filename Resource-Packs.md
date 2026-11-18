@@ -1,5 +1,3 @@
-# Resource Packs
-
 ## Brief Primer: How Emuera loads a game
 
 An Emuera game is a folder. The engine reads what it needs from fixed places inside that folder, and the path of a file decides what the engine does with it:
